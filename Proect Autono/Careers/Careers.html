@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Autono</title>
+    <link rel="stylesheet" href="./Careers.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <!-- AUTONO logo -->
+      <a href="/" class="logo">AUTONO</a>
+
+      <!-- Nav links + subscribe -->
+      <div class="nav-container">
+        <ul class="nav-links">
+          <li><a href="/Technology/technology.html" class="nav-item">Technology</a></li>
+          <li><a href="/about/about.html" class="nav-item">About</a></li>
+          <li><a href="../Careers/Careers.html" class="nav-item">Careers</a></li>
+        </ul>
+        <button class="subscribe-btn">Subscribe</button>
+      </div>
+
+      <!-- Hamburger for tablet/mobile -->
+      <button class="hamburger" aria-label="Open menu">☰</button>
+    </nav>
+
+    <!-- Offcanvas menu for mobile -->
+    <aside class="offcanvas" id="offcanvas-menu">
+      <button class="close-btn" aria-label="Close menu">×</button>
+      <ul class="offcanvas-links">
+        <li><a href="/Technology/technology.html" class="nav-item">Technology</a></li>
+        <li><a href="/about/about.html" class="nav-item">About</a></li>
+        <li><a href="../Careers/Careers.html"" class="nav-item">Careers</a></li>
+      </ul>
+      <button class="subscribe-btn offcanvas-subscribe">Subscribe</button>
+    </aside>
+
+    <!-- Hero text section -->
+    <section class="hero-section">
+      <h1>WE MAKE<br />BIG IDEAS HAPPEN</h1>
+      <p>Join Us for the Ride</p>
+    </section>
+
+    <script>
+      const hamburger = document.querySelector(".hamburger");
+      const offcanvas = document.getElementById("offcanvas-menu");
+      const closeBtn = document.querySelector(".close-btn");
+
+      hamburger.addEventListener("click", () => {
+        offcanvas.classList.add("show");
+      });
+
+      closeBtn.addEventListener("click", () => {
+        offcanvas.classList.remove("show");
+      });
+    </script>
+
+    <!-- --------------LOCATION---------------- -->
+
+    <section class="location-section">
+      <div class="content-wrapper">
+        <div class="left-side">
+          <div class="divider"></div>
+
+          <div class="text-block">
+            <p class="subheading">LOCATION</p>
+            <h1>We’re based in San Francisco’s innovation hub</h1>
+
+            <p class="body-text">
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font. I’m a great place for you to
+              tell a story and let your users know a little more about you.
+            </p>
+          </div>
+        </div>
+
+        <div class="right-side">
+          <!-- Replace with your real SVG or image -->
+          <img
+            src="https://static.wixstatic.com/media/84770f_b277d32c4552480eb4068ee023b6402d~mv2.jpg/v1/fill/w_1273,h_836,al_l,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_b277d32c4552480eb4068ee023b6402d~mv2.jpg"
+            alt="Building Illustration"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------JOB OPENINGS--------------------- -->
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-left">
+        <h4 class="sub">JOB OPENINGS</h4>
+        <h1>
+          Changing the future of<br />transportation means<br />thinking
+          differently.
+        </h1>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font. I'm a great place for you to
+          tell a story and let your users know a little more about you.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <img
+        src="https://static.wixstatic.com/media/c837a6_dd610e0724af42ebbc47147f9fbbedf1~mv2.jpg/v1/fill/w_1400,h_836,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_dd610e0724af42ebbc47147f9fbbedf1~mv2.jpg
+        alt="light trails" />
+      </div>
+    </section>
+
+    <!-- JOB CARDS SECTION -->
+    <section class="jobs">
+      <div class="job-card">
+        <h3>ELECTRICAL ENGINEER</h3>
+        <p class="location">San Francisco, CA</p>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font.
+        </p>
+        <button class="apply">Apply Now →</button>
+      </div>
+
+      <div class="job-card">
+        <h3>DATA SCIENTIST</h3>
+        <p class="location">San Francisco, CA</p>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font.
+        </p>
+        <button class="apply">Apply Now →</button>
+      </div>
+
+      <div class="job-card">
+        <h3>ARTIFICIAL INTELLIGENCE RESEARCHER</h3>
+        <p class="location">San Francisco, CA</p>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font.
+        </p>
+        <button class="apply">Apply Now →</button>
+      </div>
+
+      <div class="job-card">
+        <h3>DEEP LEARNING ENGINEER</h3>
+        <p class="location">San Francisco, CA</p>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font.
+        </p>
+        <button class="apply">Apply Now →</button>
+      </div>
+    </section>
+
+    <!-- CV SUBMISSION BOX -->
+    <section class="cv-box">
+      <div class="cv-inner">
+        <p class="big-text">
+          Didn't find the position<br />
+          you're looking for?<br />
+          Send us your CV
+        </p>
+
+        <button class="submit">Submit →</button>
+      </div>
+    </section>
+
+    <!-- Fotter -->
+
+    <footer class="footer">
+      <div class="footer-left">
+        <div class="brand">AUTONO</div>
+
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>Technology</h4>
+            <p>Tel: 123-456-7890</p>
+          </div>
+
+          <div class="link-group">
+            <h4>About</h4>
+            <p>Email: info@mysite.com</p>
+          </div>
+
+          <div class="link-group">
+            <h4>Careers</h4>
+            <p>500 Terry Francine St<br />San Francisco, CA 94158</p>
+          </div>
+        </div>
+
+        <p class="copyright">© 2035 by Autono. Powered and secured by Wix</p>
+      </div>
+
+      <div class="footer-right">
+        <h3>SUBSCRIBE</h3>
+        <p>Sign up to receive Autono news and updates.</p>
+
+        <form class="subscribe-form">
+          <input type="email" placeholder="Email *" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <label class="checkbox">
+          <input type="checkbox" /> Yes, subscribe me to your newsletter. *
+        </label>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/company/wix-com"
+            ><img
+              src="https://static.wixstatic.com/media/6ea5b4a88f0b4f91945b40499aa0af00.png/v1/fill/w_48,h_48,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6ea5b4a88f0b4f91945b40499aa0af00.png"
+              alt="LinkedIn"
+          /></a>
+          <a href="https://www.facebook.com/wix"
+            ><img
+              src="https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_48,h_48,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png"
+              alt="Facebook"
+          /></a>
+          <a href="https://x.com/wix"
+            ><img
+              src="https://static.wixstatic.com/media/c7d035ba85f6486680c2facedecdcf4d.png/v1/fill/w_48,h_48,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c7d035ba85f6486680c2facedecdcf4d.png"
+              alt="Twitter"
+          /></a>
+          <a href="https://www.instagram.com/wix/#"
+            ><img
+              src="https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_48,h_48,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png"
+              alt="Instagram"
+          /></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
